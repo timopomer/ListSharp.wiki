@@ -60,9 +60,9 @@ ___
 
 ##### COMBINE
 
-`COMBINE[ROWS,ROWS] WITH [(STRG)]`
+`COMBINE[(ROWS),(ROWS),...] WITH [(STRG)]`
 
-combines two ROWS next to each other with a certain string in between the lines
+combines requested ROWS next to each other with a certain string in between the lines
 
 ###### *example usage:*
 ```
