@@ -2,19 +2,6 @@
 
 #### STRG & ROWS functions:
 
-##### ROWSPLIT
-
-`ROWSPLIT (VAR) BY [(VAR)]`
-
-creates ROWS variable out of a string or a row by splitting it using the parameter between the 2 square brackets
-
-
-###### *example usage:*
-```
-ROWS AllLines = ROWSPLIT FileContents BY [<newline>]
-ROWS DotSplit = ROWSPLIT AllLines BY ["."]
-```
-___
 
 ##### REPLACE
 
@@ -45,6 +32,20 @@ SRTG FileContents = READ[<here>+@"\mytextfile.txt"]
 ___
 
 #### ROWS functions:
+
+##### ROWSPLIT
+
+`ROWSPLIT (VAR) BY [(VAR)]`
+
+creates ROWS variable out of a string or a row by splitting it using the parameter between the 2 square brackets
+
+
+###### *example usage:*
+```
+ROWS AllLines = ROWSPLIT FileContents BY [<newline>]
+ROWS DotSplit = ROWSPLIT AllLines BY ["."]
+```
+___
 
 ##### EXTRACT
 
