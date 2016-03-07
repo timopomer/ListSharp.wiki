@@ -3,17 +3,11 @@
 #### STRG & ROWS functions:
 
 
-##### REPLACE
+##### [REPLACE](https://github.com/timopomer/ListSharp/wiki/REPLACE)
 
 `REPLACE[(STRG),(STRG)] IN (VAR)`
 
-repalces a certain string by another string in a rows/strg variable
-
-###### *example usage:*
-```
-SRTG Mylang = REPLACE["python","ListSharp"] IN somestrg
-ROWS Mylangs = REPLACE["python","ListSharp"] IN somerows
-```
+replaces a string by another string in a rows/strg variable
 ___
 
 
