@@ -13,16 +13,11 @@ ___
 
 #### STRG functions:
 
-##### READ
+##### [READ](https://github.com/timopomer/ListSharp/wiki/READ)
 
 `READ[(STRG)]`
 
 reads location put between the 2 square brackets
-
-###### *example usage:*
-```
-SRTG FileContents = READ[<here>+@"\mytextfile.txt"]
-```
 ___
 
 #### ROWS functions:
