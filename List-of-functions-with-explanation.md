@@ -22,7 +22,7 @@ ___
 
 #### ROWS functions:
 
-##### ROWSPLIT
+##### [ROWSPLIT](https://github.com/timopomer/ListSharp/wiki/ROWSPLIT)
 
 `ROWSPLIT (VAR) BY [(VAR)]`
 
