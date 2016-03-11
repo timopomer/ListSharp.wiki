@@ -20,6 +20,7 @@ ___
 reads location put between the 2 square brackets
 ___
 
+
 #### ROWS functions:
 
 ##### [ROWSPLIT](https://github.com/timopomer/ListSharp/wiki/ROWSPLIT)
@@ -27,25 +28,13 @@ ___
 `ROWSPLIT (VAR) BY [(VAR)]`
 
 creates ROWS variable out of a string or a row by splitting it using the parameter between the 2 square brackets
-
-
-###### *example usage:*
-```
-ROWS AllLines = ROWSPLIT FileContents BY [<newline>]
-ROWS DotSplit = ROWSPLIT AllLines BY ["."]
-```
 ___
 
-##### EXTRACT
+##### [EXTRACT](https://github.com/timopomer/ListSharp/wiki/EXTRACT)
 
 `EXTRACT COLLUM[(INT)] FROM (ROWS) SPLIT BY [(STRG)]`
 
 splits each line of a ROWS variable into multiple segments by a given parameter and extracts the collum asked for
-
-###### *example usage:*
-```
-ROWS LeftSide = EXTRACT COLLUM[1] FROM ALLROWS SPLIT BY [":"]
-```
 ___
 
 ##### COMBINE
