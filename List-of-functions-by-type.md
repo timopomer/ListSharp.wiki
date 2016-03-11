@@ -20,43 +20,6 @@
 | [GETLINES](https://github.com/timopomer/ListSharp/wiki/GETLINES) 	| takes certain rows form a ROWS variable into another ROWS variable                                                	|
 | [ADD](https://github.com/timopomer/ListSharp/wiki/ADD)           	| adds ROWS/STRG variables to a single ROWS variable                                                                	|
 
-##### COMBINE
-
-`COMBINE[(ROWS),(ROWS),...] WITH [(STRG)]`
-
-combines requested ROWS next to each other with a certain string in between the lines
-
-###### *example usage:*
-```
-ROWS BothSides = COMBINE[RIGHTSIDE,LEFTSIDE] WITH ["<>"]
-```
-___
-
-##### GETLINES
-
-`GETLINES (ROWS) [(INT),(INT)-(INT),....]`
-
-takes certain rows form a ROWS variable into another ROWS variable
-
-###### *example usage:*
-```
-ROWS BestLines = GETLINES RIGHTSIDE [1,4-6]
-```
-___
-
-##### ADD
-
-`ADD[(VAR),(VAR),....] TO ROWS`
-
-adds ROWS/STRG variables to a single ROWS variable
-
-###### *example usage:*
-```
-ROWS AllMyCompliments = ADD["Handsome person",morecompliments] TO AllMyCompliments
-```
-___
-
-
 #### SPECIAL functions:
 
 ##### SHOW
