@@ -14,32 +14,11 @@
 | **SPECIAL FUNCTIONS**                                             |                                                                                                                   	|
 | [SHOW](https://github.com/timopomer/ListSharp/wiki/SHOW)      	| Shows a variable in the output,or all the variables of a certain type by showing ALL/ROWS/STRG                     	|
 | [OUTP](https://github.com/timopomer/ListSharp/wiki/OUTP)      	| Outputs a variable to a text file                                                                                 	|
-#### SPECIAL functions:
 
-##### SHOW
 
-`SHOW = (VAR)`
 
-Shows a variable in the output,or all the variables of a certain type by showing ALL/ROWS/STRG
 
-###### *example usage:*
-```
-SHOW = ALLROWS
-SHOW = "We can write what we want here"
-SHOW = "ALL"
-```
-___
 
-##### OUTP
-
-`OUTP = (VAR) HERE[(STRG)]`
-
-Outputs a variable to a text file
-
-###### *example usage:*
-```
-OUTP = ALLROWS HERE[<here>+@"\output.txt"]
-```
 ___
 
 ### Special constants
