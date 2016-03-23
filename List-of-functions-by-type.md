@@ -2,15 +2,16 @@
 
 | **ROWS & STRG FUNCTIONS**                                         |                                                                                                                       |
 |-------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------|
-| [REPLACE](https://github.com/timopomer/ListSharp/wiki/REPLACE) 	| replaces a string by another string in a rows/strg variable                                                           |
+| [REPLACE](https://github.com/timopomer/ListSharp/wiki/REPLACE) 	| replaces a string by another one in a ROWS/STRG variable                                                           |
 | **STRG FUNCTIONS**                                                |                                                                                                                    	|
-| [READ](https://github.com/timopomer/ListSharp/wiki/READ) 	        | reads location put between the 2 square brackets 	                                                                    |
+| [READ](https://github.com/timopomer/ListSharp/wiki/READ) 	        | reads text from file                               								                                    |
+| [DOWNLOAD](https://github.com/timopomer/ListSharp/wiki/DOWNLOAD) 	| downloads text from a website url					                                                                    |
 | **ROWS FUNCTIONS**                                                |                                                                                                                   	|
 | [ROWSPLIT](https://github.com/timopomer/ListSharp/wiki/ROWSPLIT) 	| creates ROWS variable out of a string or a row by splitting it using the parameter between the 2 square brackets  	|
 | [EXTRACT](https://github.com/timopomer/ListSharp/wiki/EXTRACT)   	| splits each line of a ROWS variable into multiple segments by a given parameter and extracts the collum asked for 	|
-| [COMBINE](https://github.com/timopomer/ListSharp/wiki/COMBINE)   	| combines requested ROWS next to each other with a certain string in between the lines                             	|
-| [GETLINES](https://github.com/timopomer/ListSharp/wiki/GETLINES) 	| takes certain rows form a ROWS variable into another ROWS variable                                                	|
+| [COMBINE](https://github.com/timopomer/ListSharp/wiki/COMBINE)   	| combines ROWS variables next to one another horizontally other with a certain string in between them                 	|
+| [GETLINES](https://github.com/timopomer/ListSharp/wiki/GETLINES) 	| takes a range of lines from a ROWS variable                                              								|
 | [ADD](https://github.com/timopomer/ListSharp/wiki/ADD)           	| adds ROWS/STRG variables to a single ROWS variable                                                                	|
 | **SPECIAL FUNCTIONS**                                             |                                                                                                                   	|
-| [SHOW](https://github.com/timopomer/ListSharp/wiki/SHOW)      	| Shows a variable in the output,or all the variables of a certain type by showing ALL/ROWS/STRG                     	|
-| [OUTP](https://github.com/timopomer/ListSharp/wiki/OUTP)      	| Outputs a variable to a text file                                                                                 	|
+| [SHOW](https://github.com/timopomer/ListSharp/wiki/SHOW)      	| Shows a variable in the output,or all the variables of a certain type                    								|
+| [OUTP](https://github.com/timopomer/ListSharp/wiki/OUTP)      	| Outputs a variable to a file                                                                            		     	|
