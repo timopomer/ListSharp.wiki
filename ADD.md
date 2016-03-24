@@ -1,6 +1,6 @@
 ##### ADD
 
-`ADD[(VAR),(VAR),....] TO ROWS`
+`ADD[(VAR),(VAR),....] TO (ROWS)`
 
 adds ROWS/STRG variables to a single ROWS variable
 
