@@ -3,6 +3,7 @@
 | **ROWS & STRG FUNCTIONS**                                         |                                                                                                                       |
 |-------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------|
 | [REPLACE](https://github.com/timopomer/ListSharp/wiki/REPLACE) 	| replaces a string by another one in a ROWS/STRG variable                                             		            |
+| [GETBETWEEN](https://github.com/timopomer/ListSharp/wiki/GETBETWEEN)| gets everything in between 2 STRGS in a ROWS/STRG variable                                             		        |
 | **STRG FUNCTIONS**                                                |                                                                                                                    	|
 | [READ](https://github.com/timopomer/ListSharp/wiki/READ) 	        | reads text from file                               								                                    |
 | [DOWNLOAD](https://github.com/timopomer/ListSharp/wiki/DOWNLOAD) 	| downloads text from a website url					                                                                    |
