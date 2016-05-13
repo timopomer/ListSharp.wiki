@@ -1,17 +1,20 @@
 ##### FOREACH
 
-`EXTRACT COLLUM[(INT)] FROM (ROWS) SPLIT BY [(STRG)]`
+`FOREACH STRG IN (ROWS) AS (STRG_TEMP)`
 
-splits each line of a ROWS variable into multiple segments by a given parameter and extracts the collum asked for
+splits each line of a ROWS variable into a Temporary STRG variable so you can do something for each line
 
 ###### *example usage:*
 ```
-ROWS LeftSide = EXTRACT COLLUM[1] FROM ALLROWS SPLIT BY [":"]
+[FOREACH STRG IN allPeople AS person]
+{
+SHOW=person
+}
 ```
 ___
 
 ###### *test case:*
-download now: https://github.com/timopomer/ListSharp/blob/master/ListSharp/Examples/EXTRACT.ls
+download now: https://github.com/timopomer/ListSharp/blob/master/ListSharp/Examples/FOREACH.ls
 
 ___
 
