@@ -1,0 +1,36 @@
+##### SELECT
+```
+SELECT FROM (ROWS) WHERE[EVERY STRG (IS|ISNOT|CONTAINS) (STRG)]
+SELECT FROM (ROWS) WHERE[EVERY STRG (IS|ISNOT|CONTAINS|CONTAINSNOT) (ANY|EVERY) STRG IN (ROWS)]
+SELECT FROM (ROWS) WHERE[EVERY STRG LENGTH (ISEQUAL|ISOVER|ISUNDER) (INT)]
+SELECT FROM (ROWS) WHERE[EVERY STRG LENGTH (ISEQUAL|ISOVER|ISUNDER) (STRG|ROWS) LENGTH]
+SELECT FROM (ROWS) WHERE[EVERY STRG LENGTH (ISEQUAL|ISOVER|ISUNDER) (ANY|EVERY) STRG LENGTH IN (ROWS)]
+```
+extract certain ROWS if they meet a condition
+
+###### *example usage:*
+```
+ROWS valueable = SELECT FROM rocks WHERE[EVERY STRG IS "GOLD"]
+```
+___
+
+###### *test case:*
+download now: https://github.com/timopomer/ListSharp/blob/master/ListSharp/Examples/SELECT.ls
+
+___
+
+###### *study the code:*
+```
+ROWS nums = {"1", "12", "123", "1234","12345"}
+ROWS chars = { "1","ab","abc","abcd","abcde","abcdef"}
+
+ROWS s = SELECT FROM nums WHERE[EVERY STRG IS ANY STRG IN chars]  //{ "1"}
+ROWS s = SELECT FROM nums WHERE[EVERY STRG ISNOT ANY STRG IN chars]  //{ "12", "123", "1234","12345"}
+ROWS s = SELECT FROM nums WHERE[EVERY STRG CONTAINS "4"]  //{ "1234","12345"}
+ROWS s = SELECT FROM nums WHERE[EVERY STRG CONTAINSNOT "4"]  //{ "1","12","123"}
+ROWS s = SELECT FROM chars WHERE[EVERY STRG CONTAINSNOT EVERY STRG IN nums]  //{"ab","abc","abcd","abcde","abcdef"}
+ROWS s = SELECT FROM chars WHERE[EVERY STRG LENGTH ISOVER EVERY STRG LENGTH IN nums]  //{"ab","abc","abcd","abcde","abcdef"}
+ROWS s = SELECT FROM nums WHERE[EVERY STRG LENGTH ISUNDER 4]  //{ "1","12","123"}
+ROWS s = SELECT FROM nums WHERE[EVERY STRG LENGTH ISOVER 2]  //{ "123","1234","12345"}
+ROWS s = SELECT FROM nums WHERE[EVERY STRG LENGTH ISEQUAL 3]  //{ "123"}
+```
