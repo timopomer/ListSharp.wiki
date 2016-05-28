@@ -14,7 +14,7 @@
 | [COMBINE](https://github.com/timopomer/ListSharp/wiki/COMBINE)   	| combines ROWS variables next to one another horizontally other with a certain string in between them                 	|
 | [GETLINES](https://github.com/timopomer/ListSharp/wiki/GETLINES) 	| takes a range of lines from a ROWS variable                                              								|
 | [ADD](https://github.com/timopomer/ListSharp/wiki/ADD)           	| adds ROWS/STRG variables to a single ROWS variable                                                                	|
-| [FILTER](https://github.com/timopomer/ListSharp/wiki/FILTER)      | filters out certain rows that meet a condition                                                                     	|
+| [SELECT](https://github.com/timopomer/ListSharp/wiki/SELECT)      | extract certain ROWS if they meet a condition                                                                      	|
 | **SPECIAL FUNCTIONS**                                             |                                                                                                                   	|
 | [SHOW](https://github.com/timopomer/ListSharp/wiki/SHOW)      	| Shows a variable in the output,or all the variables of a certain type                    								|
 | [OUTP](https://github.com/timopomer/ListSharp/wiki/OUTP)      	| Outputs a variable to a file                                                                            		     	|
