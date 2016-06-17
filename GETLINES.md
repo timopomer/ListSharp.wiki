@@ -1,12 +1,12 @@
 ##### GETLINES
 
-`GETLINES (ROWS) [(INT),(INT)-(INT),....]`
+`GETLINES (ROWS) [(INT),(INT) TO (INT),....]`
 
 takes certain rows form a ROWS variable into another ROWS variable
 
 ###### *example usage:*
 ```
-ROWS BestLines = GETLINES RIGHTSIDE [1,4-6]
+ROWS BestLines = GETLINES RIGHTSIDE [1,4 TO 6]
 ```
 ___
 
