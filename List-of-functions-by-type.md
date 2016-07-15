@@ -19,5 +19,5 @@
 | **SPECIAL FUNCTIONS**                                             |                                                                                                                   	|
 | [SHOW](https://github.com/timopomer/ListSharp/wiki/SHOW)      	| Shows a variable in the output,or all the variables of a certain type                    								|
 | [OUTP](https://github.com/timopomer/ListSharp/wiki/OUTP)      	| Outputs a variable to a file                                                                            		     	|
-| [DEBG](https://github.com/timopomer/ListSharp/wiki/DEBG)      	| Shows variable to user in a window that lets him copy it and use it for debugging purpuses                            |
-| [NOTF](https://github.com/timopomer/ListSharp/wiki/NOTF)      	| Displays a notifcation to the user to let him know something is happening before he can see the output at the end    	|
+| [DEBG](https://github.com/timopomer/ListSharp/wiki/DEBG)      	| Shows variable to user in a window that lets him copy it and use it for debugging purposes                            |
+| [NOTF](https://github.com/timopomer/ListSharp/wiki/NOTF)      	| Displays a notification to the user to let him know something is happening before he can see the output at the end    	|
