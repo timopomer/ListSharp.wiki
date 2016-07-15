@@ -6,7 +6,7 @@ Displays a notification to the user to let him know something is happening befor
 
 ###### *example usage:*
 ```
-`NOTF = "almost done!"`
+NOTF = "almost done!"
 ```
 ___
 
