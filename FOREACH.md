@@ -2,7 +2,7 @@
 
 `[FOREACH STRG IN (ROWS) AS (STRG_TEMP)]`
 
-splits each line of a ROWS variable into a Temporary STRG variable so you can do something for each line
+Iterates over a ROWS or NUMB list to let you do an action on each one of them        
 
 ###### *example usage:*
 ```
