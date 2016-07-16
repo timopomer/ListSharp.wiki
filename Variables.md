@@ -19,7 +19,14 @@ it exists the moment you try to access it
 
 for example
 ```
-ROWS c = ADD["a","b"] TO c
+STRG o = o
 ```
-c exists when you try to add 2 STRG's to it, even tho its declaration should in theory only happen after you did that -> all variable names exist as empty placeholders before their use
+all variable names exist as empty placeholders before their use
 
+### ListSharp variables are ambiguous, they have types but easily cast into one another
+for example
+```
+ROWS list = {"1","2"} //list is equal to {1,2}
+STRG line = list //line is equal to "12"
+ROWS list = line //list is equal to {12}
+```
