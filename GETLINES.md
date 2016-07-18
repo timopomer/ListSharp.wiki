@@ -1,6 +1,6 @@
 ##### GETLINES
 
-`GETLINES (ROWS) [(INT),(INT) TO (INT),....]`
+`GETLINES (ROWS) [(NUMB),(NUMB) TO (NUMB),....]`
 
 takes certain rows form a ROWS variable into another ROWS variable
 
