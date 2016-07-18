@@ -1,6 +1,6 @@
 ##### GETLINE
 
-`GETLINE (ROWS) [(INT)]`
+`GETLINE (ROWS) [(NUMB)]`
 
 gets single STRG from a ROWS variable at specified line
 
