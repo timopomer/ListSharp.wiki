@@ -1,8 +1,8 @@
 ##### GETRANGE
 
-`GETRANGE (VAR) FROM [(INT)] TO [(INT)]`
+`GETRANGE (STRG|ROWS) FROM [(NUMB)] TO [(NUMB)]`
 
-gets range of characters from a ROWS/STRG variable
+gets range of characters from a STRG/ROWS variable
 
 ###### *example usage:*
 ```
