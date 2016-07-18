@@ -1,7 +1,8 @@
 ##### FOREACH
-
-`[FOREACH STRG IN (ROWS) AS (STRG_TEMP)]`
-
+```
+[FOREACH STRG IN (ROWS) AS (STRG_TEMP)]
+[FOREACH NUMB IN (NUMB TO NUMB..) AS (NUMB_TEMP)]
+```
 Iterates over a ROWS or NUMB list to let you do an action on each one of them        
 
 ###### *example usage:*
