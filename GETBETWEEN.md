@@ -1,7 +1,7 @@
 ##### GETBETWEEN
-
-`GETBETWEEN (VAR) [(STRG)] AND [(STRG)]`
-
+```
+GETBETWEEN (VAR) [(STRG)] AND [(STRG)]
+```
 Outputs a variable to a text file
 
 ###### *example usage:*
