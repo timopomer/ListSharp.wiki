@@ -1,7 +1,7 @@
 ##### ROWSPLIT
-
-`ROWSPLIT (VAR) BY [(VAR)]`
-
+```
+ROWSPLIT (VAR) BY [(VAR)]
+```
 creates ROWS variable out of a string or a row by splitting it using the parameter between the 2 square brackets
 
 ###### *example usage:*
