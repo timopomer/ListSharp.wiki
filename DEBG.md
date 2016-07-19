@@ -1,7 +1,7 @@
 ##### DEBG
-
-`DEBG = (STRG|ROWS|NUMB)`
-
+```
+DEBG = (STRG|ROWS|NUMB)
+```
 Shows variable to user in a window that lets him copy it and use it for debugging purpuses
 
 ###### *example usage:*
