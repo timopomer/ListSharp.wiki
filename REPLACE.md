@@ -1,7 +1,7 @@
 ##### REPLACE
-
-`REPLACE[(STRG),(STRG)] IN (VAR)`
-
+```
+REPLACE[(STRG),(STRG)] IN (VAR)
+```
 repalces a certain string by another string in a rows/strg variable
 
 ###### *example usage:*
