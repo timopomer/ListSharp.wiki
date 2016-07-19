@@ -1,7 +1,7 @@
 ##### NOTF
-
-`NOTF = (STRG)`
-
+```
+NOTF = (STRG)
+```
 Displays a notification to the user to let him know something is happening before he can see the output at the end
 
 ###### *example usage:*
