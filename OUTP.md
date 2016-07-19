@@ -1,7 +1,7 @@
 ##### OUTP
-
-`OUTP = (VAR) HERE[(STRG)]`
-
+```
+OUTP = (VAR) HERE[(STRG)]
+```
 Outputs a variable to a text file
 
 ###### *example usage:*
