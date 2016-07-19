@@ -1,7 +1,7 @@
 ##### GETRANGE
-
-`GETRANGE (STRG|ROWS) FROM [(NUMB)] TO [(NUMB)]`
-
+```
+GETRANGE (STRG|ROWS) FROM [(NUMB)] TO [(NUMB)]
+```
 gets range of characters from a STRG/ROWS variable
 
 ###### *example usage:*
