@@ -1,7 +1,7 @@
 ##### SHOW
-
-`SHOW = (STRG|ROWS|NUMB)`
-
+```
+SHOW = (STRG|ROWS|NUMB)
+```
 Shows a variable in the output,or all the variables of a certain type by showing ALL/ROWS/STRG
 
 ###### *example usage:*
