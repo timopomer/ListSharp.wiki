@@ -3,7 +3,7 @@
 ##### #ShowDebuggingInformation
 
 ```
-#ShowDebuggingInformation: true/false
+#ShowDebuggingInformation: (BOOL)
 ```
 
 Enables or disables the showing of debugging information in the output of the console like the interpreted c# code
