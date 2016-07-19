@@ -1,7 +1,7 @@
 ##### READ
-
-`READ[(STRG)]`
-
+```
+READ[(STRG)]
+```
 reads location put between the 2 square brackets
 
 ###### *example usage:*
