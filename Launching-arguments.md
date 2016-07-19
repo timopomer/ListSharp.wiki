@@ -6,9 +6,9 @@
 #ShowDebuggingInformation: (BOOL)
 ```
 
-Enables or disables the showing of debugging information in the output of the console like the interpreted c# code
+Enables or disables the showing of debugging information in the output of the console like the interpreted c# code: defaults to true
 
-**defaults to true**
+
 
 ***
 ##### #DownloadMaxTries
@@ -17,7 +17,7 @@ Enables or disables the showing of debugging information in the output of the co
 #DownloadMaxTries: (NUMB)
 ```
 
-Sets the maximum amount of tries downloading a webpage should have untill it returns an empty STRG
+Sets the maximum amount of tries downloading a webpage should have untill it returns an empty STRG: defaults to 1
 
-**defaults to 1**
+
 
