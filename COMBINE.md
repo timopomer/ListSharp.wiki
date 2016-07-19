@@ -1,7 +1,7 @@
 ##### COMBINE
-
-`COMBINE[(ROWS),(ROWS),...] WITH [(STRG)]`
-
+```
+COMBINE[(ROWS),(ROWS),...] WITH [(STRG)]
+```
 combines requested ROWS next to each other with a certain string in between the lines
 
 ###### *example usage:*
