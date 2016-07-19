@@ -1,7 +1,7 @@
 ##### DOWNLOAD
-
-`DOWNLOAD[(STRG)]`
-
+```
+DOWNLOAD[(STRG)]
+```
 downloads html code from website url that is put between the 2 square brackets
 
 ###### *example usage:*
