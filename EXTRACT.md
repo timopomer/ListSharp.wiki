@@ -1,7 +1,7 @@
 ##### EXTRACT
-
-`EXTRACT COLLUM[(NUMB)] FROM (ROWS) SPLIT BY [(STRG)]`
-
+```
+EXTRACT COLLUM[(NUMB)] FROM (ROWS) SPLIT BY [(STRG)]
+```
 splits each line of a ROWS variable into multiple segments by a given parameter and extracts the collum asked for
 
 ###### *example usage:*
