@@ -1,22 +1,20 @@
 ### List of functions by type
 
-| **ROWS & STRG FUNCTIONS**                                         |                                                                                                                       |
-|-------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------|
-| [REPLACE](https://github.com/timopomer/ListSharp/wiki/REPLACE) 	| replaces a string by another one in a ROWS/STRG variable                                             		            |
-| [GETBETWEEN](https://github.com/timopomer/ListSharp/wiki/GETBETWEEN)| gets everything in between 2 STRGS in a ROWS/STRG variable                                             		        |
-| [GETRANGE](https://github.com/timopomer/ListSharp/wiki/GETRANGE)  | gets everything in between 2 locations (including) in a ROWS/STRG variable                                            |
-| **STRG FUNCTIONS**                                                |                                                                                                                    	|
-| [READ](https://github.com/timopomer/ListSharp/wiki/READ) 	        | reads text from file                               								                                    |
-| [DOWNLOAD](https://github.com/timopomer/ListSharp/wiki/DOWNLOAD) 	| downloads text from a website url					                                                                    |
-| [GETLINE](https://github.com/timopomer/ListSharp/wiki/GETLINE) 	| puts a single line from a ROWS into a STRG				                                                            |
-| **ROWS FUNCTIONS**                                                |                                                                                                                   	|
-| [ROWSPLIT](https://github.com/timopomer/ListSharp/wiki/ROWSPLIT) 	| creates ROWS variable out of a string or a row by splitting it using the parameter between the 2 square brackets  	|
-| [EXTRACT](https://github.com/timopomer/ListSharp/wiki/EXTRACT)   	| splits each line of a ROWS variable into multiple segments by a given parameter and extracts the collum asked for 	|
-| [COMBINE](https://github.com/timopomer/ListSharp/wiki/COMBINE)   	| combines ROWS variables next to one another horizontally other with a certain string in between them                 	|
-| [GETLINES](https://github.com/timopomer/ListSharp/wiki/GETLINES) 	| takes a range of lines from a ROWS variable                                              								|
-| [SELECT](https://github.com/timopomer/ListSharp/wiki/SELECT)      | extract certain ROWS if they meet a condition                                                                      	|
-| **SPECIAL FUNCTIONS**                                             |                                                                                                                   	|
-| [SHOW](https://github.com/timopomer/ListSharp/wiki/SHOW)      	| Shows a variable in the output,or all the variables of a certain type                    								|
-| [OUTP](https://github.com/timopomer/ListSharp/wiki/OUTP)      	| Outputs a variable to a file                                                                            		     	|
-| [DEBG](https://github.com/timopomer/ListSharp/wiki/DEBG)      	| Shows variable to user in a window that lets him copy it and use it for debugging purposes                            |
-| [NOTF](https://github.com/timopomer/ListSharp/wiki/NOTF)      	| Displays a notification to the user to let him know something is happening before he can see the output at the end    	|
+**ROWS & STRG FUNCTIONS**
+
+| Name       | Purpuse                                                           | Use                                                                   | Test case                                                                                            |
+|------------|-------------------------------------------------------------------|-----------------------------------------------------------------------|------------------------------------------------------------------------------------------------------|
+| REPLACE    | Replace a STRG with another STRG in a STRG/ROWS                   | `REPLACE [(STRG),(STRG)] IN (STRG|ROWS)`                              | [REPLACE.ls](https://github.com/timopomer/ListSharp/blob/master/ListSharp/Examples/REPLACE.ls)       |
+| GETBETWEEN | Get text between 2 STRG'S IN STRG/ROWS                            | `GETBETWEEN (STRG|ROWS),[(STRG)] AND [(STRG)]`                        | [GETBETWEEN.ls](https://github.com/timopomer/ListSharp/blob/master/ListSharp/Examples/GETBETWEEN.ls) |
+| GETRANGE   | Get text between 2 NUMB indexes in STRG/ROWS                      | `GETRANGE (STRG|ROWS) FROM [(NUMB)] TO [(NUMB)]`                      | [GETRANGE.ls](https://github.com/timopomer/ListSharp/blob/master/ListSharp/Examples/GETRANGE.ls)     |
+| READ       | Read STRG from file                                               | `READ[(STRG)]`                                                        | [READ.ls](https://github.com/timopomer/ListSharp/blob/master/ListSharp/Examples/READ.ls)             |
+| DOWNLOAD   | Download STRG from url as source                                  | `DOWNLOAD[(STRG)]`                                                    | [DOWNLOAD.ls](https://github.com/timopomer/ListSharp/blob/master/ListSharp/Examples/DOWNLOAD.ls)     |
+| GETLINES   | Get certain lines from ROWS                                       | `GETLINES (ROWS) [(NUMB),(NUMB) TO (NUMB),....]`                      | [GETLINES.ls](https://github.com/timopomer/ListSharp/blob/master/ListSharp/Examples/GETLINES.ls)     |
+| ROWSPLIT   | Splits a STRG/ROWS using another STRG/ROWS                        | `ROWSPLIT (STRG|ROWS) BY [(STRG|ROWS)]`                               | [ROWSPLIT .ls](https://github.com/timopomer/ListSharp/blob/master/ListSharp/Examples/ROWSPLIT .ls)   |
+| EXTRACT    | Extracts a certain column from each line in a split ROWS          | `EXTRACT COLLUM[(NUMB)] FROM (ROWS) SPLIT BY [(STRG)]`                | [EXTRACT.ls](https://github.com/timopomer/ListSharp/blob/master/ListSharp/Examples/EXTRACT.ls)       |
+| COMBINE    | Combines a number of ROWS vertically using a STRG in between them | `COMBINE[(ROWS),(ROWS),...] WITH [(STRG)]`                            | [COMBINE.ls](https://github.com/timopomer/ListSharp/blob/master/ListSharp/Examples/COMBINE.ls)       |
+| SELECT     | Extract ROWS based on a condition                                 | Complex: [Select](https://github.com/timopomer/ListSharp/wiki/SELECT) | [SELECT.ls](https://github.com/timopomer/ListSharp/blob/master/ListSharp/Examples/SELECT.ls)         |
+| SHOW       | Show a single or all variables in the console                     | `SHOW = (VAR)`                                                        | [SHOW.ls](https://github.com/timopomer/ListSharp/blob/master/ListSharp/Examples/SHOW.ls)             |
+| OUTP       | Output a variable to a file                                       | `OUTP = (VAR) HERE[(STRG)]`                                           | [OUTP.ls] (https://github.com/timopomer/ListSharp/blob/master/ListSharp/Examples/OUTP.ls)            |
+| DEBG       | Show a variable in a window so you can copy it while running      | `DEBG = (VAR)`                                                        | [DEBG.ls](https://github.com/timopomer/ListSharp/blob/master/ListSharp/Examples/DEBG.ls)             |
+| NOTF       | Display a notification showing a STRG to the user                 | `NOTF = (STRG)`                                                       | [NOTF.ls](https://github.com/timopomer/ListSharp/blob/master/ListSharp/Examples/NOTF.ls)             |
