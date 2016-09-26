@@ -1,23 +1,8 @@
 ### Launching arguments
 
-##### #ShowDebuggingInformation
+Launching arguments are a way to interact with the ListSharp compiler to set compiler variables while or before executing a script
 
-```
-#ShowDebuggingInformation: (True|False)
-```
-
-Enables or disables the showing of debugging information in the output of the console like the interpreted c# code: defaults to true
-
-
-
-***
-##### #DownloadMaxTries
-
-```
-#DownloadMaxTries: (NUMB)
-```
-
-Sets the maximum amount of tries downloading a webpage should have untill it returns an empty STRG: defaults to 1
-
-
-
+| Launching argument        | Options       | Default | Use                                                                                               |
+|---------------------------|---------------|---------|---------------------------------------------------------------------------------------------------|
+| #ShowDebuggingInformation | (True\|False) | True    | Toggles the diaplay of debugging information in the output of the console                         |
+| #DownloadMaxTries         | (NUMB)        | 1       | Sets the maximum amount of tries downloading a webpage should have until it returns an empty STRG |
