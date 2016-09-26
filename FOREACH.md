@@ -17,15 +17,3 @@ ___
 ###### *test case:*
 download now: https://github.com/timopomer/ListSharp/blob/master/ListSharp/Examples/FOREACH.ls
 
-___
-
-
-###### *study the code:*
-```
-ROWS chars = {"a","b","c","d","e","g"}
-[FOREACH STRG IN chars AS character]
-{
-//shows a then b then c ....
-SHOW=character
-}
-```
