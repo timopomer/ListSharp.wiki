@@ -13,13 +13,3 @@ ___
 ###### *test case:*
 download now: https://github.com/timopomer/ListSharp/blob/master/ListSharp/Examples/DEBG.ls
 
-___
-
-###### *study the code:*
-```
-ROWS nums = {"1","2","3","4","5","6","7","8","9"}
-[IF nums CONTAINS "1"]
-DEBG = nums
-
-//this might indicate a bug so I indicate a DEBG to hypothetically see whats wrong with nums
-```
