@@ -15,7 +15,7 @@ ROWS valueable = SELECT FROM rocks WHERE[EVERY STRG IS "GOLD"]
 ___
 
 ###### *test case:*
-download now: https://github.com/timopomer/ListSharp/blob/master/ListSharp/Examples/SELECT.ls
+download now: https://github.com/timopomer/ListSharp_tests/blob/master/Tests/SELECT.ls
 
 ___
 
