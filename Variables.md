@@ -26,14 +26,28 @@ all variable names exist as empty placeholders before their use
 ### ListSharp variables are ambiguous, they have types but easily cast into one another
 
 ```
-ROWS list = {"1","2"} //list is equal to {1,2}
-STRG line = list //line is equal to "12"
-ROWS list = line //list is equal to {12}
+ROWS list = {"1","2"}
+STRG line = list
+ROWS list = line
 ```
 #### Additionally that means you can logically add different variable types together
 
 ```
-ROWS list = {"1","2"} //list is equal to {1,2}
-ROWS list = list + "3" //list is equal to {1,2,3}
-STRG nums = list + 4 //nums is equal to 1234
+ROWS list = {"1","2"}
+ROWS list = list + "3"
+STRG nums = list + 4
 ```
+#### Sometimes you need to cast variables
+```
+ROWS list = STRG[{"1","2"}] + "3"
+```
+
+#### Under the hood when you assign a value to a variable type the entire value is cast to that type
+```
+ROWS arr = "1" + "2"
+//is implicitly
+ROWS arr = ROWS["1" + "2"]
+//which is also implicitly
+ROWS arr = ROWS["1","2"]
+```
+
