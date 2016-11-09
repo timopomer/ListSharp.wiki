@@ -1,4 +1,4 @@
-### Launching arguments
+### Arguments
 
 Launching arguments are a way to interact with the ListSharp transpiler to set compiler variables while executing a script
 
